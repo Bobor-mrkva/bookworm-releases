@@ -3,6 +3,23 @@
     <channel>
         <title>Bookworm</title>
         <item>
+            <title>0.7.2</title>
+            <pubDate>Sun, 29 Nov 2026 22:32:03 +0100</pubDate>
+            <link>https://github.com/Bobor-mrkva/bookworm</link>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm-0.7.2.dmg" length="4251215" type="application/octet-stream" sparkle:edSignature="gU6cdGUfovZMya/IApP3LJKaH0GU0NMRpCaT3R++uh+4hzSodvVI7xHo8kwudk1x78LL/yxTKV2IQlAuceLoAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm27-26.delta" sparkle:deltaFrom="26" length="1425206" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tyz3n7FR1GtEl2V+IG/JybPikJblut2t2pNboUIJk9kL3pDcmVT7P/mG1X/V6R9zWAU4DPAp1oVSyAHYYQO7Cg=="/>
+                <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm27-25.delta" sparkle:deltaFrom="25" length="1474302" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JmR0Q+84qk6wdcguHJ7/Cw2Ky0qC1yR9SrVtbHiTYzhgUgQ3MtYklpmsCk77rhv6iKq6IxWQYlNc3sMWqW7xBw=="/>
+                <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm27-24.delta" sparkle:deltaFrom="24" length="1770170" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8F0sb4+fsPPondpf7OOrHMckCu0N70kETRA4/NOV0vkYL0T03Ma2BM5IYI+Z3aKP/u7IMbJ61ssRVevAo7YNCA=="/>
+                <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm27-23.delta" sparkle:deltaFrom="23" length="1776806" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="a42uAb/652k/i6ncLRZiCySyKycdTUAnOdJg4KLMVb9YK+50Ek2TH9o0Iyf3YGRAfdeKN5rRWvFtGBhaY9dRBw=="/>
+                <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm27-21.delta" sparkle:deltaFrom="21" length="1791786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EWPNaC2ShYljS1TCGv8IWdyDyRZ9hbQmQftskkPAa/xtXXa7Wft5apuT2yykWdDEvVvbWG2Zn7nURqz+U8f6CQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.7.1</title>
             <pubDate>Mon, 16 Nov 2026 22:28:30 +0100</pubDate>
             <link>https://github.com/Bobor-mrkva/bookworm</link>
@@ -33,23 +50,6 @@
                 <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm25-23.delta" sparkle:deltaFrom="23" length="1272626" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OVZ+5j21kF+DbGmX7Ytup4TPAZeTfqASzBljRMP7hwsmlDRs5m6S36D3i40Sfdxa1VncHJZHHx9rRYdaQJH9Dg=="/>
                 <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm25-20.delta" sparkle:deltaFrom="20" length="1328294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cUBITchZl03kUTHUYMcS2QPlbhLDNL0I3Fp+ovc4Qn6OLhlGMmC+vSKBVPP365dSNLMJcB3B77MBi5gETZM5AQ=="/>
                 <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm25-19.delta" sparkle:deltaFrom="19" length="1336438" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GhMD0X9VczPgs+4eGH8ZcEVFNu52cmvDHozWhIRJailKzYAW06vNy2pDx54eu2F8NMXdI5ZjuAh7pj4QMOehCg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.6.4</title>
-            <pubDate>Mon, 19 Oct 2026 14:49:42 +0200</pubDate>
-            <link>https://github.com/Bobor-mrkva/bookworm</link>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>0.6.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm-0.6.4.dmg" length="3590516" type="application/octet-stream" sparkle:edSignature="FJxqjMdWGEBb+EoeBN6ag33yEwxikoJzKCWktvssaPS0NOcrMWXg9rCYiosPrgKEnpRcvykjPUaTBb+OTdA1CQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm24-23.delta" sparkle:deltaFrom="23" length="331758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9nHf6enp74Y00HyguEvhYlzCRyLTXrtJLE91IGcBWZleOMH5LQPL21wa0Kcri8sjW3bu0Dyr6SyOeUO3yd3ZCQ=="/>
-                <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm24-21.delta" sparkle:deltaFrom="21" length="419858" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KzsK6SvPrlbzHEVP5OvsafJ4eTMiHi0UX2eLJUx+8kngqLRiGy+QIwpjlcTpkbijQT85qfcHpveDIxR3i/P+CQ=="/>
-                <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm24-20.delta" sparkle:deltaFrom="20" length="440986" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IhE6Gx6ImX7caA6fhkZmMjda0Pyfa8EK9AMC9ykeBpvohr6KRL17vM0OHi8qziEejhdRqlGSKYcdpTK10MbDAg=="/>
-                <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm24-19.delta" sparkle:deltaFrom="19" length="467678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qoRi5Y6Q3upwy+YdLu/yqnMBlhsLefqaJ0HpsElmqHP1ncnlP9sMrE5n0wGBxZw8dhVMajflMHMp4UoBQPDNAQ=="/>
-                <enclosure url="https://github.com/Bobor-mrkva/bookworm-releases/releases/download/latest/Bookworm24-18.delta" sparkle:deltaFrom="18" length="1112218" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="09iYApRE/8uWk+DyD6Yo2Kqa02oTNxB1i6gRTo7UaD6fVxNLtG6iT6YlsNIK3ryFUAtHpv/5oiVEn2cD5cxSDw=="/>
             </sparkle:deltas>
         </item>
     </channel>
